@@ -30,7 +30,8 @@ until you have finished.
 
 ## Send it back
 
-Send the filled CSV to Shankar directly (not in the lab repo or a chat channel). Questions: ask Shankar.
+Attach the filled CSV in a comment on [issue #2](https://github.com/shankarpandala/era-v5-lab/issues/2) of this fork, with the date you read it
+(not in the lab repo or a chat channel). Questions: ask Shankar.
 
 The sheets are random samples from public datasets on Hugging Face (FineWeb-2, Sangraha, IndicCorpV2). They are kept on
 this branch for the readers only; it is not part of the lab repo.
