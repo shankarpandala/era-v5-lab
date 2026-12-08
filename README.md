@@ -28,5 +28,6 @@ Please edit only `label` and `note`, and keep every other column and row as it i
 
 ## Send it back
 
-Send the filled CSV to Shankar directly (not in the lab repo or a chat channel). The text is from sample v0, which comes
+Attach the filled CSV in a comment on [issue #2](https://github.com/shankarpandala/era-v5-lab/issues/2) of this fork, with the date you read it
+(not in the lab repo or a chat channel). The text is from sample v0, which comes
 from public datasets; this branch is for the reader only and is not part of the lab repo.
