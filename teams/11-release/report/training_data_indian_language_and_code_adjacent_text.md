@@ -37,12 +37,17 @@ Evidence on `main`:
 ### Cleaning rules and reader checks
 
 Data B wrote cleaning rules for defects such as hidden characters and words cut before a vowel sign. Data A's
-pipeline applies each rule to the packs where readers found the defect. Data B tested rules on each pack's gold
-set, a set of valid documents used to check whether a rule changes or drops good text.
+pipeline runs the Data B rules in its cleaning spec, each only on the packs where readers found the defect.
+Data B and Data A tested each rule on the gold sets of the packs it acts on. A gold set contains documents
+that two readers marked clean. The Malayalam, Odia and two Tamil packs had no gold set and received no Data B
+rule. In the cleaner v1.5 harm check, `DB-C6-001` changed 2 of 80 gold documents in `ind-te-sangraha-v`.
 
-At Gate 3, native readers checked samples from the cleaned Indic shards. Data B compared the reported defects with
-the raw text and found that most were already present in the source. The audit also found a rule that deleted a
-valid list from a Bengali tutorial. Data A switched off that rule in the cleaner update in [#1590](https://github.com/theschoolofai/era-v5-lab/pull/1590).
+At Gate 3, native readers checked samples from most of the cleaned Indic shards. Data B compared the reported
+defects with the raw text and found that most were already present in the source. The audit found two rules
+that harmed valid text. One removed Sanskrit verse numbers, which
+[#767](https://github.com/theschoolofai/era-v5-lab/pull/767) fixed. The other deleted a valid list from a Bengali
+tutorial. On 7 Dec 2026, TSAI switched off that rule in
+[#1590](https://github.com/theschoolofai/era-v5-lab/pull/1590), in cleaner v1.5, which the data run pins.
 
 Evidence on `main`:
 
